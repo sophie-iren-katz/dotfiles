@@ -92,6 +92,8 @@ brew "ripgrep"
 brew "shellcheck"
 # Cross-shell prompt for astronauts
 brew "starship"
+# Command-line tool to interact with Gitea servers
+brew "tea"
 # Free software distribution for the TeX typesetting system
 brew "texlive"
 # Programmatically correct mistyped console commands
