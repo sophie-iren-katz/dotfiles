@@ -1,3 +1,4 @@
+tap "arturious/tap"
 tap "bats-core/bats-core", trusted: true
 tap "hashicorp/tap", trusted: true
 tap "nikitabobko/tap", trusted: true
@@ -114,6 +115,8 @@ brew "zsh-autocomplete"
 brew "zsh-autosuggestions"
 # Fish shell like syntax highlighting for zsh
 brew "zsh-syntax-highlighting"
+# Mac temperature sensors and fan control with overheat protection
+brew "arturious/tap/ougi", trusted: true
 # Common assertions for Bats
 brew "bats-core/bats-core/bats-assert"
 # Supporting library for Bats test helpers

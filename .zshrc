@@ -113,3 +113,6 @@ alias iren='bun run "/Users/sophie/Code/iren-v2/cli/index.ts"'
 export PATH="/opt/homebrew/opt/node@24/bin:$PATH"
 
 alias mpv='iren mpv run'
+
+# sentry
+fpath=("/Users/sophie/.local/share/zsh/site-functions" $fpath); if [[ -o interactive ]]; then if ! (( $+functions[compdef] )); then autoload -Uz compinit; compinit; fi; autoload -Uz _sentry; compdef _sentry sentry; fi
