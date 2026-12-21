@@ -5,6 +5,8 @@ tap "nikitabobko/tap", trusted: true
 tap "pulumi/tap", trusted: true
 tap "shaharia-lab/tap", trusted: true
 tap "symbioose/tap", "https://github.com/Symbioose/homebrew-tap", trusted: { casks: ["claude-switcher"] }
+# Simple, modern, secure file encryption
+brew "age"
 # Official Amazon AWS command-line interface
 brew "awscli"
 # Bash Automated Testing System
@@ -17,14 +19,16 @@ brew "clang-format"
 brew "cliclick"
 # Cross-platform make
 brew "cmake"
-# Cryptography and SSL/TLS Toolkit
-brew "openssl@3", link: true
 # Dependency manager for Cocoa projects
 brew "cocoapods"
+# GNU File, Shell, and Text utilities
+brew "coreutils"
 # Secure runtime for JavaScript and TypeScript
 brew "deno"
 # Generate documentation for several programming languages
 brew "doxygen"
+# Cryptography and SSL/TLS Toolkit
+brew "openssl@3", link: true
 # Modern, maintained replacement for ls
 brew "eza"
 # Simple, fast and user-friendly alternative to find
@@ -33,14 +37,16 @@ brew "fd"
 brew "ffmpeg"
 # GNU compiler collection
 brew "gcc"
-# Text-based UI library
-brew "ncurses"
 # GNU debugger
 brew "gdb"
 # GitHub command-line tool
 brew "gh"
+# Official Actions runner for Gitea
+brew "gitea-runner"
 # Fast linters runner for Go
 brew "golangci-lint"
+# Text-based UI library
+brew "ncurses"
 # Improved top (interactive process viewer)
 brew "htop"
 # Configurable static site generator
@@ -95,8 +101,6 @@ brew "shellcheck"
 brew "starship"
 # Command-line tool to interact with Gitea servers
 brew "tea"
-# Free software distribution for the TeX typesetting system
-brew "texlive"
 # Programmatically correct mistyped console commands
 brew "thefuck"
 # Terminal multiplexer
@@ -130,9 +134,10 @@ brew "shaharia-lab/tap/slackcli"
 # Command-line interface for 1Password
 cask "1password-cli"
 # AeroSpace is an i3-like tiling window manager for macOS
-cask "nikitabobko/tap/aerospace@0.19.2", trusted: true
+cask "nikitabobko/tap/aerospace", trusted: true
 # App to build and share containerised applications and microservices
 cask "docker-desktop"
+# Menlo with Powerline status line symbols
 cask "font-menlo-for-powerline"
 # Set of tools to manage resources and applications hosted on Google Cloud
 cask "gcloud-cli"

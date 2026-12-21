@@ -8,6 +8,17 @@ after-startup-command = []
 # Start AeroSpace at login
 start-at-login = false
 
+# See: https://nikitabobko.github.io/AeroSpace/guide#config-version
+config-version = 2
+
+# v2 no longer infers these from the keybindings below; listed explicitly to
+# keep v1 behavior. Keep in sync with the alt-<key> workspace bindings.
+persistent-workspaces = [
+    "Code1", "Chat", "AI", "Org", "Spotify", "Media", "DB", "Docker", "Code3", "Code2",
+    "A", "B", "Reading", "G", "Term3", "M", "N", "Term2", "Term1", "WebP",
+    "R", "T", "U", "V", "WebK", "X", "Y", "Z",
+]
+
 # Normalizations. See: https://nikitabobko.github.io/AeroSpace/guide#normalization
 enable-normalization-flatten-containers = true
 enable-normalization-opposite-orientation-for-nested-containers = true
