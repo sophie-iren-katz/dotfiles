@@ -155,7 +155,9 @@ cask "tailscale-app"
 cask "vlc"
 # Multiplayer code editor
 cask "zed"
+go "github.com/saucesteals/shop/cmd/shop"
 cargo "cargo-insta"
+uv "amazon-orders", with: ["amazon-auth==1.1.5"]
 uv "black"
 uv "crewai"
 uv "mempalace"
