@@ -23,6 +23,8 @@ brew "cmake"
 brew "cocoapods"
 # GNU File, Shell, and Text utilities
 brew "coreutils"
+# GNU data recovery tool
+brew "ddrescue"
 # Secure runtime for JavaScript and TypeScript
 brew "deno"
 # Generate documentation for several programming languages
